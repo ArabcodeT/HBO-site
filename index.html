@@ -1,274 +1,354 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>HBO max</title>
-    <link rel="stylesheet" href="./scss/main.css">
-</head>
-<body>
+    <link rel="stylesheet" href="./scss/main.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
     <!-- ! header start -->
-     <header>
-        <!-- ! nav start -->
+    <header>
+      <!-- ! nav start -->
 
-        <nav class="hbo_nav">
-            <div class="left_side">
-                <div class="logo">
-                    <a href="index.html"><img class="a_logo" src="https://www.hbo.com/img/hbo-logo-blk.svg" alt="HBO Logo"></a>
-                </div>
-                <ul class="nav_links">
-                    <li class="link__li"><a class="link__a" href="#">Series</a></li>
-                    <li class="link__li"><a class="link__a" href="./pages/movies.html">Movies</a></li>
-                    <li class="link__li"><a class="link__a" href="#">New & Last Chance</a></li>
-                    <li class="link__li"><a class="link__a" href="#">Schedule</a></li>
-                    <li class="link__li"><a class="link__a" href="#">Free Episodes</a></li>
-                    <li class="link__li"><a class="link__a" href="#">More</a></li>
-            </div>
-            <div class="right_side">
-                <button class="sign_in"><a href="">sign in</a> </button>
-                <button class="sign_up"><a href="./pages/signup.html">sign up for</a>  <img src="./images/HBO_Max_logo_(May_2025).png" alt="HBO max logo"> </button>
-            </div>
-        </nav>
-        <!-- ! nav end -->
-     </header>
+      <nav class="hbo_nav">
+        <div class="left_side">
+          <div class="logo">
+            <a href="index.html"
+              ><img
+                class="a_logo"
+                src="https://www.hbo.com/img/hbo-logo-blk.svg"
+                alt="HBO Logo"
+            /></a>
+          </div>
+          <ul class="nav_links">
+            <li class="link__li"><a class="link__a" href="#">Series</a></li>
+            <li class="link__li">
+              <a class="link__a" href="./pages/movies.html">Movies</a>
+            </li>
+            <li class="link__li">
+              <a class="link__a" href="#">New & Last Chance</a>
+            </li>
+            <li class="link__li"><a class="link__a" href="#">Schedule</a></li>
+            <li class="link__li">
+              <a class="link__a" href="#">Free Episodes</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                More
+              </a>
+              <ul class="dropdown-menu">
+                <li>
+                  <a class="dropdown-item" href="./pages/documentaries.html"
+                    >Documentaries</a
+                  >
+                </li>
+                <li><a class="dropdown-item" href="#">Specials</a></li>
+                <li><a class="dropdown-item" href="#">Sports</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+        <div class="right_side">
+          <button class="sign_in"><a href="">sign in</a></button>
+          <button class="sign_up">
+            <a href="./pages/signup.html">sign up for</a>
+            <img
+              src="./images/HBO_Max_logo_(May_2025).png"
+              alt="HBO max logo"
+            />
+          </button>
+        </div>
+      </nav>
+      <!-- ! nav end -->
+    </header>
     <!-- ! header end -->
 
     <!-- !main start -->
     <main>
-        <!-- ! section start -->
+      <!-- ! section start -->
 
-        <section class="baner_section">
-            <div class="baner_text">
-                <p class="streaming">now streaming</p>
-                <h1 class="baner_h1 baner">A Knight of the Seven Kingdoms </h1>
-                <p class="baner_p baner">
-                    A century before the events of Game of Thrones, two unlikely heroes wander Westeros-a naïve but brave knight, Ser Duncan the Tall, and his diminutive squire, Egg-in the new series adapted from George R. R. Martin's novella</p>
-                    <div class="buttons">
-                        <input type="checkbox" id="video-toggle" class="video-toggle" />
+      <section class="baner_section">
+        <div class="baner_text">
+          <p class="streaming">now streaming</p>
+          <h1 class="baner_h1 baner">A Knight of the Seven Kingdoms</h1>
+          <p class="baner_p baner">
+            A century before the events of Game of Thrones, two unlikely heroes
+            wander Westeros-a naïve but brave knight, Ser Duncan the Tall, and
+            his diminutive squire, Egg-in the new series adapted from George R.
+            R. Martin's novella
+          </p>
+          <div class="buttons">
+            <input type="checkbox" id="video-toggle" class="video-toggle" />
 
-                        <label for="video-toggle" class="play-btn">
-                          ▶ Watch Trailer
-                        </label>
-                        
-                        <div class="video-modal">
-                          <label for="video-toggle" class="overlay"></label>
-                        
-                          <div class="video-box">
-                            <label for="video-toggle" class="close-btn">✕</label>
-                        
-                            <video controls muted> 
-                              <source src="./videos/trailer.mp4" type="video/mp4">
-                            </video>
-                          </div>
-                        </div>
-                        
-                        <button class="baner_btn">find out more</button>
-                    </div>
-                </div>
-        </section>
-        <!-- ! section end -->
+            <label for="video-toggle" class="play-btn"> ▶ Watch Trailer </label>
 
-            <div class="stream_latest__title">
-            <h1 class="stream_text">Stream the Latest</h1>    
-            </div>
-        <section class="stream_latest">
+            <div class="video-modal">
+              <label for="video-toggle" class="overlay"></label>
 
-            
+              <div class="video-box">
+                <label for="video-toggle" class="close-btn">✕</label>
 
-
-
-            <div class="stream_card">
-                <div class="stream_card__image">
-                    <img class="stream__image" src="./images/bill maher.png" alt="stream image">
-                </div>
-                <div class="stream_card__text">
-                    <p class="stream_p">AVALIABLE NOW</p>
-                    <h4 class="stream_title">Real Time with Bill maher</h4>
-                    <p class="stream_txt">Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae quaerat aspernatur eos tenetur hic? Suscipit rem minima quaerat accusantium aperiam delectus pariatur quidem ex totam, magni, autem vel magnam laborum?</p>         
-                </div>
-            </div>
-            <div class="stream_card">
-                <div class="stream_card__image">
-                    <img class="stream__image" src="./images/industry.png" alt="stream image">
-                </div>
-                <div class="stream_card__text">
-                    <p class="stream_p">AVALIABLE NOW</p>
-                    <h4 class="stream_title">Industry</h4>
-                    <p class="stream_txt">Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae quaerat aspernatur eos tenetur hic? Suscipit rem minima quaerat accusantium aperiam delectus pariatur quidem ex totam, magni, autem vel magnam laborum?</p>         
-                </div>
-            </div>
-            <div class="stream_card">
-                <div class="stream_card__image">
-                    <img class="stream__image" src="./images/incident.png" alt="stream image">
-                </div>
-                <div class="stream_card__text">
-                    <p class="stream_p">AVALIABLE NOW</p>
-                    <h4 class="stream_title">Critical incident: Death at the Border</h4>
-                    <p class="stream_txt">Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae quaerat aspernatur eos tenetur hic? Suscipit rem minima quaerat accusantium aperiam delectus pariatur quidem ex totam, magni, autem vel magnam laborum?</p>         
-                </div>
-            </div>
-            <div class="stream_card">
-                <div class="stream_card__image">
-                    <img class="stream__image" src="./images/music.png" alt="stream image">
-                </div>
-                <div class="stream_card__text">
-                    <p class="stream_p">AVALIABLE NOW</p>
-                    <h4 class="stream_title">Music Box: Happy and You Know it</h4>
-                    <p class="stream_txt">Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae quaerat aspernatur eos tenetur hic? Suscipit rem minima quaerat accusantium aperiam delectus pariatur quidem ex totam, magni, autem vel magnam laborum?</p>         
-                </div>
-            </div>
-        </section>
-
-        <section class="tonight">
-            <div class="tonight__header">
-              <h2>Tonight on HBO</h2>
-              <a href="#" class="schedule-link">
-                SEE FULL SCHEDULE →
-              </a>
-            </div>
-          
-            <div class="tonight__divider"></div>
-          
-            <div class="tonight__cards">
-              <div class="tonight-card">
-                <h3>Industry - S4:E3 - Habseligkeiten</h3>
-                <span>9:57 PM EST</span>
-              </div>
-          
-              <div class="tonight-card">
-                <h3>Margaret</h3>
-                <span>11:00 PM EST</span>
-              </div>
-          
-              <div class="tonight-card">
-                <h3>A Knight of the Seven Kingdoms...</h3>
-                <span>1:33 AM EST</span>
+                <video controls muted>
+                  <source src="./videos/trailer.mp4" type="video/mp4" />
+                </video>
               </div>
             </div>
-          </section>
-          
 
+            <button class="baner_btn">find out more</button>
+          </div>
+        </div>
+      </section>
+      <!-- ! section end -->
 
+      <div class="stream_latest__title">
+        <h1 class="stream_text">Stream the Latest</h1>
+      </div>
+      <section class="stream_latest">
+        <div class="stream_card">
+          <div class="stream_card__image">
+            <img
+              class="stream__image"
+              src="./images/bill maher.png"
+              alt="stream image"
+            />
+          </div>
+          <div class="stream_card__text">
+            <p class="stream_p">AVALIABLE NOW</p>
+            <h4 class="stream_title">Real Time with Bill maher</h4>
+            <p class="stream_txt">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae
+              quaerat aspernatur eos tenetur hic? Suscipit rem minima quaerat
+              accusantium aperiam delectus pariatur quidem ex totam, magni,
+              autem vel magnam
+            </p>
+          </div>
+        </div>
+        <div class="stream_card">
+          <div class="stream_card__image">
+            <img
+              class="stream__image"
+              src="./images/industry.png"
+              alt="stream image"
+            />
+          </div>
+          <div class="stream_card__text">
+            <p class="stream_p">AVALIABLE NOW</p>
+            <h4 class="stream_title">Industry</h4>
+            <p class="stream_txt">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae
+              quaerat aspernatur eos tenetur hic? Suscipit rem minima quaerat
+              accusantium aperiam delectus pariatur quidem ex totam, magni,
+              autem vel magnam
+            </p>
+          </div>
+        </div>
+        <div class="stream_card">
+          <div class="stream_card__image">
+            <img
+              class="stream__image"
+              src="./images/incident.png"
+              alt="stream image"
+            />
+          </div>
+          <div class="stream_card__text">
+            <p class="stream_p">AVALIABLE NOW</p>
+            <h4 class="stream_title">Critical incident: Death at the Border</h4>
+            <p class="stream_txt">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae
+              quaerat aspernatur eos tenetur hic? Suscipit rem minima quaerat
+              accusantium aperiam delectus pariatur quidem ex totam, magni,
+              autem vel magnam
+            </p>
+          </div>
+        </div>
+        <div class="stream_card">
+          <div class="stream_card__image">
+            <img
+              class="stream__image"
+              src="./images/music.png"
+              alt="stream image"
+            />
+          </div>
+          <div class="stream_card__text">
+            <p class="stream_p">AVALIABLE NOW</p>
+            <h4 class="stream_title">Music Box: Happy and You Know it</h4>
+            <p class="stream_txt">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae
+              quaerat aspernatur eos tenetur hic? Suscipit rem minima quaerat
+              accusantium aperiam delectus pariatur quidem ex totam, magni,
+              autem vel magnam
+            </p>
+          </div>
+        </div>
+      </section>
 
-        <section class="hero">
-            <div class="hero__container">
-          
-              <!-- LEFT: Posters -->
-              <div class="hero__posters">
-                <div class="poster">
-                  <img src="https://static.hbo.com/2024-07/house-of-the-dragon-mid-season-2.jpg" alt="House of the Dragon">
-                </div>
-          
-                <div class="poster">
-                  <img src="https://static.hbo.com/2025-05/the-sopranos-2x3.jpg" alt="The Sopranos">
-                </div>
-          
-                <div class="poster">
-                  <img src="https://static.hbo.com/2024-03/TheLastofUs_2560x3840-c.jpg" alt="The Last of Us">
-                </div>
-              </div>
-          
-              <!-- RIGHT: Text -->
-              <div class="hero__content">
-                <img class="logo_max" src="./images/HBO_Max_logo_(May_2025).png" alt="">
-          
-                <p class="subtitle">
-                  Must-See Series, Movies<br>
-                  & More
-                </p>
-          
-                <a href="#" class="btn">
-                  SIGN UP NOW
-                </a>
-              </div>
-          
+      <section class="tonight">
+        <div class="tonight__header">
+          <h2>Tonight on HBO</h2>
+          <a href="#" class="schedule-link"> SEE FULL SCHEDULE → </a>
+        </div>
+
+        <div class="tonight__divider"></div>
+
+        <div class="tonight__cards">
+          <div class="tonight-card">
+            <h3>Industry - S4:E3 - Habseligkeiten</h3>
+            <span>9:57 PM EST</span>
+          </div>
+
+          <div class="tonight-card">
+            <h3>Margaret</h3>
+            <span>11:00 PM EST</span>
+          </div>
+
+          <div class="tonight-card">
+            <h3>A Knight of the Seven Kingdoms...</h3>
+            <span>1:33 AM EST</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="hero">
+        <div class="hero__container">
+          <!-- LEFT: Posters -->
+          <div class="hero__posters">
+            <div class="poster">
+              <img
+                src="https://static.hbo.com/2024-07/house-of-the-dragon-mid-season-2.jpg"
+                alt="House of the Dragon"
+              />
             </div>
-          </section>
 
-
-          <section class="coming-soon">
-            <h2 class="coming-soon__title">Coming Soon to HBO</h2>
-          
-            <div class="coming-soon__carousel">
-              <span class="arrow arrow--left">‹</span>
-          
-              <div class="coming-soon__content">
-                <img
-                  src="https://static.hbo.com/2026-01/neighbors-s1-ka-1920.jpg?w=640"
-                  alt="Neighbors"
-                  class="coming-soon__image"
-                />
-          
-                <div class="coming-soon__info">
-                  <span class="premiere">
-                    PREMIERES FEBRUARY 13 AT 9 PM
-                  </span>
-          
-                  <h3>Neighbors</h3>
-          
-                  <p>
-                    This explosive series goes inside the chaotic and complicated
-                    disputes of neighbors, and the extreme lengths they’ll go to
-                    defend what’s theirs.
-                  </p>
-                </div>
-              </div>
-          
-              <span class="arrow arrow--right">›</span>
+            <div class="poster">
+              <img
+                src="https://static.hbo.com/2025-05/the-sopranos-2x3.jpg"
+                alt="The Sopranos"
+              />
             </div>
-          </section>
 
+            <div class="poster">
+              <img
+                src="https://static.hbo.com/2024-03/TheLastofUs_2560x3840-c.jpg"
+                alt="The Last of Us"
+              />
+            </div>
+          </div>
 
-            <!-- PROMO BANNER -->
-            <section class="promo-banner">
-              <div class="promo-banner__overlay"></div>
-          
-              <div class="promo-banner__content">
-                <img class="promo-banner__logo" src="./images/HBO_Max_logo_(May_2025).png" alt="">
-          
-                <p class="promo-banner__subtitle">
-                  Plans start at $10.99/month
-                </p>
-          
-                <a href="#" class="btn-primary">
-                  SIGN UP NOW
-                </a>
-              </div>
-            </section>
-        </main>
-        <!-- !main end -->
-          
-            <!-- FOOTER -->
-            <footer class="footer">
-          
-              <img class="footer__logo" src="https://www.hbo.com/img/hbo-logo-footer.svg" alt="">
-          
-              <nav class="footer__nav">
-                <a href="#">ABOUT</a>
-                <a href="#">GET HBO</a>
-                <a href="#">HELP</a>
-                <a href="#">SHOP</a>
-                <a href="#">CAREERS</a>
-                <a href="#">HBO INSPIRES</a>
-              </nav>
-          
-              <nav class="footer__legal">
-                <a href="#">Privacy Policy</a>
-                <a href="#">Terms of Use</a>
-                <a href="#">Ad Choices</a>
-                <a href="#">Cookie Settings</a>
-              </nav>
-          
-              <p class="footer__copy">
-                © 2025 Home Box Office, Inc. All Rights Reserved.
+          <!-- RIGHT: Text -->
+          <div class="hero__content">
+            <img
+              class="logo_max"
+              src="./images/HBO_Max_logo_(May_2025).png"
+              alt=""
+            />
+
+            <p class="subtitle">
+              Must-See Series, Movies<br />
+              & More
+            </p>
+
+            <a href="#" class="btn"> SIGN UP NOW </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="coming-soon">
+        <h2 class="coming-soon__title">Coming Soon to HBO</h2>
+
+        <div class="coming-soon__carousel">
+          <span class="arrow arrow--left">‹</span>
+
+          <div class="coming-soon__content">
+            <img
+              src="https://static.hbo.com/2026-01/neighbors-s1-ka-1920.jpg?w=640"
+              alt="Neighbors"
+              class="coming-soon__image"
+            />
+
+            <div class="coming-soon__info">
+              <span class="premiere"> PREMIERES FEBRUARY 13 AT 9 PM </span>
+
+              <h3>Neighbors</h3>
+
+              <p>
+                This explosive series goes inside the chaotic and complicated
+                disputes of neighbors, and the extreme lengths they’ll go to
+                defend what’s theirs.
               </p>
-          
-              <p class="footer__note">
-                This website may contain mature content.
-              </p>
-          
-            </footer>
+            </div>
+          </div>
 
+          <span class="arrow arrow--right">›</span>
+        </div>
+      </section>
 
-</body>
+      <!-- PROMO BANNER -->
+      <section class="promo-banner">
+        <div class="promo-banner__overlay"></div>
+
+        <div class="promo-banner__content">
+          <img
+            class="promo-banner__logo"
+            src="./images/HBO_Max_logo_(May_2025).png"
+            alt=""
+          />
+
+          <p class="promo-banner__subtitle">Plans start at $10.99/month</p>
+
+          <a href="#" class="btn-primary"> SIGN UP NOW </a>
+        </div>
+      </section>
+    </main>
+    <!-- !main end -->
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <img
+        class="footer__logo"
+        src="https://www.hbo.com/img/hbo-logo-footer.svg"
+        alt=""
+      />
+
+      <nav class="footer__nav">
+        <a href="#">ABOUT</a>
+        <a href="#">GET HBO</a>
+        <a href="#">HELP</a>
+        <a href="#">SHOP</a>
+        <a href="#">CAREERS</a>
+        <a href="#">HBO INSPIRES</a>
+      </nav>
+
+      <nav class="footer__legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Ad Choices</a>
+        <a href="#">Cookie Settings</a>
+      </nav>
+
+      <p class="footer__copy">
+        © 2025 Home Box Office, Inc. All Rights Reserved.
+      </p>
+
+      <p class="footer__note">This website may contain mature content.</p>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
 </html>
