@@ -11,18 +11,30 @@
         <!-- ! header start -->
         <header>
           <!-- ! nav start -->
+          <!-- Checkbox for mobile menu toggle -->
+          <input type="checkbox" id="menu-toggle" />
   
           <nav class="hbo_nav">
+              <!-- Left side navigation -->
               <div class="left_side">
+                  <!-- Hamburger menu icon for mobile -->
+                  <label for="menu-toggle" class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                  </label>
+                  <!-- HBO Logo -->
                   <div class="logo">
                       <a href="../index.html"><img class="a_logo" src="https://www.hbo.com/img/hbo-logo-blk.svg" alt="HBO Logo"></a>
                   </div>
+                  <!-- Main navigation links -->
                   <ul class="nav_links">
                       <li class="link__li"><a class="link__a" href="#">Series</a></li>
                       <li class="link__li"><a class="link__a" href="./pages/movies.html">Movies</a></li>
                       <li class="link__li"><a class="link__a" href="#">New & Last Chance</a></li>
                       <li class="link__li"><a class="link__a" href="#">Schedule</a></li>
                       <li class="link__li"><a class="link__a" href="#">Free Episodes</a></li>
+                      <!-- Dropdown menu for More options -->
                       <li class="nav-item dropdown">  
                         <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
                           More
@@ -36,6 +48,7 @@
                     </ul>
                     
               </div>
+              <!-- Right side navigation buttons -->
               <div class="right_side">
                   <button class="sign_in"><a href="">sign in</a> </button>
                   <button class="sign_up"><a href="./pages/signup.html">sign up for</a>  <img src="./images/HBO_Max_logo_(May_2025).png" alt="HBO max logo"> </button>
@@ -44,15 +57,18 @@
           <!-- ! nav end -->
        </header>
       <!-- ! header end -->
+        <!-- !main start -->
         <main>
       
           <!-- ===================== -->
           <!-- SECTION 1 — JUST ADDED -->
           <!-- ===================== -->
+          <!-- Just Added Movies section -->
           <section class="just-added">
       
             <h2 class="section-title">Watch Just-Added Movies</h2>
       
+            <!-- Movie tiles row -->
             <div class="just-added__row">
       
               <article class="movie-tile">
@@ -79,10 +95,12 @@
       
           </section>
       
+          <!-- Hero section with show posters and sign-up CTA -->
           <section class="hero">
             <div class="hero__container">
           
               <!-- LEFT: Posters -->
+              <!-- Show posters grid -->
               <div class="hero__posters">
                 <div class="poster">
                   <img src="https://static.hbo.com/2024-07/house-of-the-dragon-mid-season-2.jpg" alt="House of the Dragon">
@@ -98,6 +116,7 @@
               </div>
           
               <!-- RIGHT: Text -->
+              <!-- Hero text content and CTA -->
               <div class="hero__content">
                 <img class="logo_max" src="./images/HBO_Max_logo_(May_2025).png" alt="">
           
@@ -117,6 +136,7 @@
           <!-- ===================== -->
           <!-- SECTION 2 — A24 -->
           <!-- ===================== -->
+          <!-- A24 Collection section -->
           <section class="collection">
       
             <h2 class="section-title">The A24 Collection</h2>
@@ -124,6 +144,7 @@
               Find more films from the beloved studio on Max.
             </p>
       
+            <!-- Featured movies grid -->
             <div class="collection__grid">
       
               <article class="feature-card">
@@ -160,9 +181,12 @@
 
 
             <!-- PROMO BANNER -->
+            <!-- Promotional banner section with background -->
             <section class="promo-banner">
+                <!-- Dark overlay for background image -->
                 <div class="promo-banner__overlay"></div>
             
+                <!-- Banner content -->
                 <div class="promo-banner__content">
                   <img class="promo-banner__logo" src="../images/HBO_Max_logo_(May_2025).png" alt="">
             
@@ -179,10 +203,13 @@
           <!-- !main end -->
             
               <!-- FOOTER -->
+              <!-- Footer section with links and legal info -->
               <footer class="footer">
             
+                <!-- HBO logo -->
                 <img class="footer__logo" src="https://www.hbo.com/img/hbo-logo-footer.svg" alt="">
             
+                <!-- Main footer navigation links -->
                 <nav class="footer__nav">
                   <a href="#">ABOUT</a>
                   <a href="#">GET HBO</a>
@@ -192,6 +219,7 @@
                   <a href="#">HBO INSPIRES</a>
                 </nav>
             
+                <!-- Legal links -->
                 <nav class="footer__legal">
                   <a href="#">Privacy Policy</a>
                   <a href="#">Terms of Use</a>
@@ -199,15 +227,18 @@
                   <a href="#">Cookie Settings</a>
                 </nav>
             
+                <!-- Copyright notice -->
                 <p class="footer__copy">
                   © 2025 Home Box Office, Inc. All Rights Reserved.
                 </p>
             
+                <!-- Content warning -->
                 <p class="footer__note">
                   This website may contain mature content.
                 </p>
             
               </footer>
+              <!-- Bootstrap JavaScript Bundle -->
               <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>  
 </body>
 </html>
